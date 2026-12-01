@@ -2,8 +2,7 @@ import java.util.Scanner;
 
 public class day91 {
     public static int mencarinilairatrata(int a, int b,int c,int d) {
-        int hasil=(a+b+c+d)/4;
-        return hasil;
+        return (a+b+c+d)/4;
     }
     public static void main(String[] args) {
         Scanner q= new Scanner(System.in);
