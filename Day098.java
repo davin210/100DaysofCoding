@@ -2,9 +2,6 @@ import java.util.Scanner;
 
 public class day98 {
     public static int fibonacci(int a){
-        if (a==0) {
-            return 0;
-        }
         if (a==1) {
             return 1;
         }
